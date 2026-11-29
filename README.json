@@ -1935,7 +1935,7 @@
             "open_issues": 171,
             "owner": "OrienteerBAP",
             "repo": "Orienteer",
-            "stars": 260,
+            "stars": 259,
             "topics": [
               "baas",
               "bap",
@@ -2076,7 +2076,7 @@
             "open_issues": 171,
             "owner": "OrienteerBAP",
             "repo": "Orienteer",
-            "stars": 260,
+            "stars": 259,
             "topics": [
               "baas",
               "bap",
@@ -2140,7 +2140,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:41:30.178Z",
+    "last_updated": "2026-11-29T00:05:55.318Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects powered by Apache Wicket ",
